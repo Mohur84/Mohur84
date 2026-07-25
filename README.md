@@ -11,7 +11,7 @@
 
 - 💬 Ask me about **Coding problems**
 
-- 📫 How to reach me **mohur.23bai11091@vitbhopal.ac.in**
+- 📫 How to reach me **mohardatta80@gmail.com**
 
 - 📄 Know about my experiences [https://1drv.ms/w/c/aa63f69ff1643069/EU22yrXhRVNIimfZ-xWLkfUBe3DdqqA6dDzaE17xRQd-eQ?e=fPetyw](https://1drv.ms/w/c/aa63f69ff1643069/EU22yrXhRVNIimfZ-xWLkfUBe3DdqqA6dDzaE17xRQd-eQ?e=fPetyw)
 
