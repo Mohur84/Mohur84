@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **Python, Java, Machine Learning**
 
-- 👨‍💻 All of my projects are available at [https://preview--myportfolio84.lovable.app/](https://preview--myportfolio84.lovable.app/)
+- 👨‍💻 All of my projects are available at [https://portfolio-one-smoky-7mk16a5k3e.vercel.app/](https://portfolio-one-smoky-7mk16a5k3e.vercel.app/)
 
 - 💬 Ask me about **Coding problems**
 
